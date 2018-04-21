@@ -19,13 +19,17 @@ If you'd rather not have the PHP monitoring page installed, and feel comfortable
 * Start the [Official nano docker image](https://github.com/nanocurrency/raiblocks/wiki/Docker-node):
   * `sudo docker pull nanocurrency/nano`
   * `sudo docker run -d -p 7075:7075/udp -p 7075:7075 -p [::1]:7076:7076 -v ~:/root nanocurrency/nano`
-* Install ruby and nanook:
+
+### Install ruby and nanook
+
+Regardless of if you did it the easy or hard way, now `ssh` to your server and install ruby and nanook!
+
   * `apt-get update`
   * `apt install ruby`
   * `gem install nanook`
-* Then start a new `irb` session and check your node's progress with nanook:
 
-`$ irb`
+Then start a new `irb` session and check your node's progress with nanook:
+
 ```ruby
 require 'nanook'
 nanook = Nanook.new("http://ip6-localhost:7076")
