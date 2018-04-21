@@ -1,1 +1,1 @@
-* [Running a Nano node](../Running-a-nano-node)
+* [Running a Nano node](Running-a-nano-node)
