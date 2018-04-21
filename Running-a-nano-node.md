@@ -6,7 +6,7 @@ You can follow the simple tutorial on [nanotools](https://nanotools.github.io/ea
 
 ### (Harder) Doing it yourself
 
-If you'd rather not have the PHP monitoring page installed, and feel comfortable with  the steps are quite easy to do it all yourself:
+If you'd rather not have the PHP monitoring page installed, and feel comfortable with the steps below then do it all yourself:
 
 * Login/sign up to [Digital Ocean](https://m.do.co/c/255aedd3fb25)
 * Create a new droplet:
