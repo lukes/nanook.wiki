@@ -1,4 +1,4 @@
-One of the easiest ways of hosting a nano node is through the [Digital Ocean](https://m.do.co/c/255aedd3fb25) $5 per month droplet. 
+This page describes hosting a nano node is through the [Digital Ocean](https://m.do.co/c/255aedd3fb25) $5 per month droplet. 
 
 ### (Easy) nanotools
 
