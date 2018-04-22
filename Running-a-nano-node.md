@@ -16,7 +16,7 @@ If you'd rather not have the PHP monitoring page installed, and feel comfortable
   * Under "Select additional options", check "IPv6"
   * Click "Create"
 * SSH to your new node (IP is on your Droplets page)
-* Start the [Official nano docker image](https://github.com/nanocurrency/raiblocks/wiki/Docker-node):
+* Download and start the [Official nano docker image](https://github.com/nanocurrency/raiblocks/wiki/Docker-node):
   * `sudo docker pull nanocurrency/nano`
   * `sudo docker run -d -p 7075:7075/udp -p 7075:7075 -p [::1]:7076:7076 -v ~:/root nanocurrency/nano`
 
