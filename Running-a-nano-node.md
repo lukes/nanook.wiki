@@ -37,6 +37,30 @@ nanook = Nanook.new("http://ip6-localhost:7076")
 nanook.node.sync_progress
 nanook.node.block_count
 ```
+### What happens next?
 
+Your node will start syncing and downloading data from the nano ledger. If your node's like mine, it will probably crash once or twice during this process. You'll know it's stopped because you won't get any response when you query it with nanook. Just start it up again:
+
+    sudo docker run -d -p 7075:7075/udp -p 7075:7075 -p [::1]:7076:7076 -v ~:/root nanocurrency/nano
+
+### Keeping the node up to date
+
+Whenever a new release of the node software is available you should:
+
+Update the docker image:
+
+    docker pull nanocurrency/nano
+
+List the docker container IDs:
+
+    docker ps
+
+Stop the running docker nano node:
+
+    sudo docker stop <container ID>
+
+Start it up again:
+
+    sudo docker run -d -p 7075:7075/udp -p 7075:7075 -p [::1]:7076:7076 -v ~:/root nanocurrency/nano
 
 
