@@ -7,3 +7,4 @@
 * [What is a wallet?](What-is-a-wallet%3F)
 * [Wallet seeds vs ids](Wallet-seeds-vs-ids)
 * [Creating and restoring wallets](Creating-and-restoring-wallets)
+* [What does a default representative for a wallet do?](What-is-does-a-default-representative-for-a-wallet-do%3F)
