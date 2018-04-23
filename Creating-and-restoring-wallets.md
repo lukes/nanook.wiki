@@ -9,7 +9,7 @@ wallet = nanook.wallet.create
 
 ### Restoring an existing wallet
 
-If you own a wallet anywhere else on the Nano network and would like to use it on your node, you can restore the wallet. This will create a new wallet on the node (with a new wallet id) with its seed set to the [original wallet's seed](Wallet-seeds-vs-ids). This will mean accounts created in the wallet will be exactly the same as those created in the original wallet.
+If you own a wallet anywhere else on the Nano network and would like to use it on your node, you can restore the wallet. This will create a new wallet on the node (with a new wallet id) with its seed set to the [original wallet's seed](Wallet-seeds-vs-ids). Having the same seed as the original wallet will mean accounts created in the wallet will be exactly the same as those that were in the original wallet.
 
 ```ruby
 nanook = Nanook.new
