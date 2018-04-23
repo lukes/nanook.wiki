@@ -9,5 +9,5 @@ wallet.change_default_representative(new_representative)
 To then also change all existing accounts in the wallet:
 
 ```ruby
-wallet.accounts.each{ |a| a.change_representative(wallet.default_representative) }
+wallet.accounts.each { |a| a.change_representative(wallet.default_representative) }
 ```
