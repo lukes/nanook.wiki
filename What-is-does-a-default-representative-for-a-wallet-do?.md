@@ -3,4 +3,11 @@ A wallet's default representative is the representative all new accounts created
 ```ruby
 nanook = Nanook.new
 wallet = nanook.wallet(wallet_id)
-walet.change_representative(new_representative)
+wallet.change_representative(new_representative)
+```
+
+To then also change all existing accounts in the wallet:
+
+```ruby
+wallet.accounts.each{ |a| a.change_representative(wallet.default_representative) }
+```
