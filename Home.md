@@ -4,6 +4,6 @@
 
 ### Wallets
 
-* [What is a wallet?](What-is-a-wallet)
+* [What is a wallet?](What-is-a-wallet%3F)
 * [Wallet seeds vs ids](Wallet-seeds-vs-ids)
 * [Creating and restoring wallets](Creating-and-restoring-wallets)
