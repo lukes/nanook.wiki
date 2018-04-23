@@ -1,1 +1,0 @@
-Wallets are created on your node.
