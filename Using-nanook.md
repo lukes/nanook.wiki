@@ -113,7 +113,7 @@ account.exists? # => true
 account.block_count # => 1
 account.history # [{ ... }]
 
-open_block = account.blocks.first # => Nanook::Block
+open_block = account.blocks.last # => Nanook::Block
 open_block.type # => "open"
 ```
 
