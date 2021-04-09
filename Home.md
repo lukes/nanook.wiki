@@ -2,6 +2,10 @@
 
 * [Running a Nano node](Running-a-nano-node)
 
+### Exploring
+
+* [Example uses of Nanook to query the network](Using-nanook)
+
 ### Wallets
 
 * [What is a wallet?](What-is-a-wallet%3F)
