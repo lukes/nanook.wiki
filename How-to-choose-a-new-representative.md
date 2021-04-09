@@ -1,4 +1,4 @@
-Visit the [list of representatives on nanode.co](https://www.nanode.co/representatives) and choose a representative that fulfils these criteria:
+Visit a [list of recommended representatives on mynano.ninja](https://mynano.ninja/) and choose a representative that fulfils these criteria:
 
 * % Total is less than 1%
 * Uptime is 100%
