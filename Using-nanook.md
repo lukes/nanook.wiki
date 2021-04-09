@@ -117,4 +117,4 @@ open_block = account.history.first[:block] # => Nanook::Block
 open_block.type # => "open"
 ```
 
-Have fun!
+Have fun and check out the [rest of the wiki](https://github.com/lukes/nanook/wiki) and [read the docs](https://github.com/lukes/nanook#all-commands)!
