@@ -24,7 +24,7 @@ wallet = nanook.wallet.restore(seed, accounts: 1)
 
 Your wallet's [default representative](What-is-does-a-default-representative-for-a-wallet-do%3F) will be one of the official developer's representatives. A healthy Nano network will be as decentralized as possible, so the next step you should do after creating or restoring a wallet is to [choose a new representative](How-to-choose-a-new-representative) and set it as your wallet's default.
 
-```
+```ruby
 wallet.change_default_representative(new_representative)
 ```
 
