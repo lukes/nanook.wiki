@@ -43,7 +43,7 @@ We still have a long time to wait.
 Let's grab the first synchronizing block (also called an _unchecked_ or _unconfirmed_ block):
 
 ```ruby
-block = node.synchronizing_blocks(limit: 1).keys.first
+block = node.synchronizing_blocks(limit: 1).keys.first # => Nanook::Block(id: "A7F96F5...480E")
 block.exists? # => false
 ```
 
@@ -56,7 +56,7 @@ block.exists?(allow_unchecked: true) # => true
 Let's have a look at the nano network:
 
 ```ruby
-nanook.network_telemetry
+nanook.network_telemetry # => { ... }
 ```
 
 There's a lot of stats about the overall state of the network.
@@ -64,6 +64,25 @@ There's a lot of stats about the overall state of the network.
 One thing in particular is the `genesis_block`, the first block of the Nano network. Let's check that out:
 
 ```ruby
-genesis_block = nanook.network_telemetry[:genesis_block]
-genesis_block.exists? # => true - Great!
+genesis_block = nanook.network_telemetry[:genesis_block] # => Nanook::Block(id: "991CF19...8948")
+genesis_block.exists? # => true 
+genesis_block.info # => { ... }
 ```
+
+### Create a wallet and account
+
+Let's create a new wallet and a new account for that wallet:
+
+Wallets exist only on your node, and nowhere else. The seed for the wallet is saved on your node, but is not available to the RPC for security reasons, so you can't get the seed from `Nanook`. The `id`s you see in `Nanook` can only be used on your node. Read [Wallet seeds vs ids](Wallet-seeds-vs-ids) to see how to retrieve your wallet seeds from your node.
+
+```ruby
+wallet = node.wallet.create # => Nanook::Wallet(id: "17AC102...B3AD")
+account = wallet.account.create # => Nanook::WalletAccount(id: "3mwtqby...n9z3")
+
+wallet.accounts # => [Nanook::WalletAccount(id: "3mwtqby...n9z3")]
+
+wallet.exists? # => true
+account.exists? # => false
+```
+
+Our account doesn't exist because it hasn't been opened yet. To open an account it has to receive its first nano payment.
