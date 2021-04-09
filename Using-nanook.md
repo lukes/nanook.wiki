@@ -75,6 +75,8 @@ Let's create a new wallet and a new account for that wallet:
 
 Your node will need to have the `enable_control` setting enabled. If you don't, these calls will raise `Nanook::NodeRpcConfigurationError` exceptions.
 
+If you don't want to enable the `enable_control` setting, you can still use any methods in [`Nanook::Account`](https://github.com/lukes/nanook/tree/3.0.0#accounts) to query accounts in the ledger. Special methods for accounts within your wallets are in [`Nanook::WalletAccount`](https://github.com/lukes/nanook/tree/3.0.0#working-with-an-account-created-on-the-node).
+
 Wallets exist only on your node, and nowhere else. The seed for the wallet is saved on your node, but is not available to the RPC for security reasons, so you can't get the seed from `Nanook`. The `id`s you see in `Nanook` can only be used on your node. Read [Wallet seeds vs ids](Wallet-seeds-vs-ids) to see how to retrieve your wallet seeds from your node.
 
 **Important:** If you plan to use the account for payments, also know that your node is a security liability. Unless you are confident with running a server securely, then please only run your node with `enable_control` enabled in order to do tests of amounts of nano that you are happy to lose if an attacker gained access to your node, and therefore its wallet seeds and accounts. Consider playing around with amounts of nano that are 0.00001 or less (it's feeless, so small amounts are fine to play with!). Also, consider [retrieving your wallet seeds](Wallet-seeds-vs-ids), otherwise, if you lose access to your node (or delete its data) you will lose access to your accounts.
