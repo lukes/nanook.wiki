@@ -1,6 +1,6 @@
 Visit a [list of recommended representatives on `mynano.ninja`](https://mynano.ninja/) and choose a representative that fulfils these criteria:
 
-* % Total is less than 1%
+* Voting Weight is less than 1%
 * Uptime is near 100%
 
 `mynano.ninja` orders the representatives according to that criteria, so pick one near the top of the list. Read https://mynano.ninja/faq for more info.
