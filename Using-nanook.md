@@ -90,3 +90,31 @@ account.exists? # => false
 ```
 
 Our account doesn't exist because it hasn't been opened yet. To open an account it has to receive its first nano payment.
+
+Send a small (<0.00001 nano is all that's needed or less!) amount to the account. Consider finding a [nano faucet](https://www.google.com/search?q=nano+faucet) to send a small amount of nano.
+
+Call `#id` on the account to see its full address. Use that address to send some nano to it.
+
+```
+account.id # => This is your account's full address
+```
+
+When you've sent some nano to the account, let's receive it to open your account!
+
+```ruby
+account.receive # => Nanook::Block
+```
+
+Now let's check it's balance:
+
+```ruby
+account.balance # => { .. }
+account.exists? # => true
+account.block_count # => 1
+account.history # [{ ... }]
+
+open_block = account.history.first[:block] # => Nanook::Block
+open_block.type # => "open"
+```
+
+Have fun!
