@@ -115,6 +115,7 @@ account.history # [{ ... }]
 
 open_block = account.blocks.last # => Nanook::Block
 open_block.type # => "open"
+open_block == account.open_block # => true
 ```
 
 Have fun and check out the [rest of the wiki](https://github.com/lukes/nanook/wiki) and [read the docs](https://github.com/lukes/nanook#all-commands)!
