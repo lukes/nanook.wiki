@@ -21,3 +21,5 @@ docker exec <container_id> rai_node --wallet_decrypt_unsafe --wallet=<wallet_id>
 ```
 
 Replacing `<container_id>` with the number below `CONTAINER ID` when you run `docker ps`, and `<wallet_id>` with the wallet id (`wallet.id`) that you see in Nanook.
+
+In case you ever lose access to your node, or the data is erased, you should write any seeds down for wallets that you intend to use to receive payments.
