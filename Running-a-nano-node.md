@@ -32,10 +32,11 @@ Then start a new `irb` session and check your node's progress with nanook:
 
 ```ruby
 require 'nanook'
-nanook = Nanook.new("http://ip6-localhost:7076")
 
-nanook.node.sync_progress
-nanook.node.block_count
+node = Nanook.new.node
+
+node.sync_progress
+node.block_count
 ```
 ### What happens next?
 
