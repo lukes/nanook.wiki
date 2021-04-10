@@ -8,14 +8,14 @@ Then try these steps to begin exploring.
 
 You'll need to know which host and port the Nano RPC is running on in order to connect.
 
-If you've installed `nano` on your server using docker, you can use `"http://ip6-localhost:7076"`. Otherwise, check your node's `config-rpc.toml` file, and `cat /etc/hosts` might give you a clue.
+If you've installed `nano` on your server [using docker](https://docs.nano.org/running-a-node/docker-management), the RPC host will either be `"http://[::1]:7076"` or `"http://127.0.0.1:7076"`. 
 
-Let's assume we're using the docker image:
+By default Nanook will connect to `"http://[::1]:7076"`:
 
 ```ruby
 require 'nanook'
 
-nanook = Nanook.new("http://ip6-localhost:7076")
+nanook = Nanook.new
 ```
 
 If we want to test the connection details are correct:
@@ -24,7 +24,11 @@ If we want to test the connection details are correct:
 nanook.rpc.test # => true
 ```
 
-We would see an error if we can't connect.
+If you see an error when you perform this test, provide the specific host:
+
+```ruby
+nanook = Nanook.new('http://127.0.0.1:7076')
+```
 
 ### Explore
 
