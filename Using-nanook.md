@@ -24,7 +24,7 @@ If we want to test the connection details are correct:
 nanook.rpc.test # => true
 ```
 
-If you see an error when you perform this test, provide the specific host:
+If you see an error when you perform this test, provide the specific host. For example, it might be:
 
 ```ruby
 nanook = Nanook.new('http://127.0.0.1:7076')
