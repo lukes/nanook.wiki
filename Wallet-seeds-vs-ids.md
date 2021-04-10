@@ -6,4 +6,12 @@ Nanook uses wallet ids to identify your wallet. A wallet id only exists locally 
 
 A seed on the other hand can be used to link any wallet to another wallet's accounts, from anywhere in the nano network. This happens by setting a wallet's seed to be the same as a previous wallet's seed. When a wallet has the same seed as another wallet, any accounts created in the second wallet will be the same accounts as those that were created in the previous wallet, and the new wallet's owner will also gain ownership of the previous wallet's accounts. Note, that the two wallets will have different ids, but the same seed.
 
-Nanook is based on the Nano RPC, which uses wallet ids and not seeds. The RPC and therefore Nanook cannot tell you what a wallet's seed is, only its id. Knowing a wallet's seed is very useful for if you ever want to restore the wallet anywhere else on the nano network besides the node you originally created it on. The nano [command line interface](https://docs.nano.org/commands/command-line-interface/) (CLI) is the only method for discovering a wallet's seed. See the [–wallet_decrypt_unsafe CLI command](https://docs.nano.org/commands/command-line-interface/#-wallet_decrypt_unsafe-walletwallet-passwordpassword).
+Nanook is based on the Nano RPC, which uses wallet ids and not seeds. The RPC and therefore Nanook cannot tell you what a wallet's seed is, only its id. Knowing a wallet's seed is very useful for if you ever want to restore the wallet anywhere else on the nano network besides the node you originally created it on. The nano [command line interface](https://docs.nano.org/commands/command-line-interface/) (CLI) is the only method for discovering a wallet's seed. See the [–-wallet_decrypt_unsafe CLI command](https://docs.nano.org/commands/command-line-interface/#-wallet_decrypt_unsafe-walletwallet-passwordpassword).
+
+At the time of writing (April 2021) if you are using the official docker image to run your node, you can call `--wallet_decrypt_unsafe` like this:
+
+```
+docker exec <container_id> rai_node --wallet_decrypt_unsafe --wallet=<wallet_id>
+```
+
+Replacing `<container_id>` with the number below `CONTAINER ID` when you run `docker ps`, and `<wallet_id>` with the wallet id (`wallet.id`) that you see in Nanook.
