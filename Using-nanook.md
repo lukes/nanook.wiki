@@ -82,7 +82,7 @@ Wallets exist only on your node, and nowhere else. The seed for the wallet is sa
 **Important:** If you plan to use the account for payments, also know that your node is a security liability. Unless you are confident with running a server securely, then please only run your node with `enable_control` enabled in order to do tests of amounts of nano that you are happy to lose if an attacker gained access to your node, and therefore its wallet seeds and accounts. Consider playing around with amounts of nano that are 0.00001 or less (it's feeless, so small amounts are fine to play with!). Also, consider [retrieving your wallet seeds](Wallet-seeds-vs-ids), otherwise, if you lose access to your node (or delete its data) you will lose access to your accounts.
 
 ```ruby
-wallet = node.wallet.create # => Nanook::Wallet(id: "17AC102...B3AD")
+wallet = nanook.wallet.create # => Nanook::Wallet(id: "17AC102...B3AD")
 account = wallet.account.create # => Nanook::WalletAccount(id: "3mwtqby...n9z3")
 
 wallet.accounts # => [Nanook::WalletAccount(id: "3mwtqby...n9z3")]
