@@ -111,7 +111,7 @@ When you've sent some nano to the account, let's receive it to open your account
 account.receive # => Nanook::Block
 ```
 
-Now let's check it's balance:
+Now let's check its balance:
 
 ```ruby
 account.balance # => { .. }
