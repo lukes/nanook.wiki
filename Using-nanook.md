@@ -1,8 +1,16 @@
 ### First steps
 
-Log into your node and fire up the Ruby CLI, like `irb` or `pry`.
+Log into your node, and install the gem:
 
-Then try these steps to begin exploring.
+```bash
+gem install nanook
+```
+
+Then fire up the Ruby CLI, like `irb` or `pry`, and require the gem:
+
+```ruby
+require 'nanook'
+```
 
 ### Connect
 
@@ -13,8 +21,6 @@ If you've installed `nano` on your server [using docker](https://docs.nano.org/r
 By default Nanook will connect to `"http://[::1]:7076"`:
 
 ```ruby
-require 'nanook'
-
 nanook = Nanook.new
 ```
 
