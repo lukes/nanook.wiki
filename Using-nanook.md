@@ -107,7 +107,7 @@ Send a small (<0.00001 nano is all that's needed or less!) amount to the account
 
 Call `#id` on the account to see its full address. Use that address to send some nano to it.
 
-```
+```ruby
 account.id # => This is your account's full address
 ```
 
